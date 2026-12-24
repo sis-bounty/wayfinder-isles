@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wayfinder Isles — the tide redraws your route</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1f6f96; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Wayfinder Isles: open-world courier game across 6 districts and 12 landmarks. WASD to move, E to collect, deliver and ride, M for the map. The tide floods the causeway and redraws your route."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
